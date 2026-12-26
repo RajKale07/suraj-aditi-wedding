@@ -1,0 +1,135 @@
+/* Lightweight CSS-only decorative textures & GPU-friendly motion */
+
+/* Rich handmade patrika paper grain with warm golden ambient vignettes */
+.patrika-paper {
+  background-color: var(--ivory-warm);
+  background-image:
+    radial-gradient(circle at 14% 14%, rgba(212, 175, 55, 0.12) 0%, transparent 44%),
+    radial-gradient(circle at 86% 45%, rgba(133, 24, 36, 0.06) 0%, transparent 42%),
+    radial-gradient(circle at 20% 88%, rgba(212, 175, 55, 0.11) 0%, transparent 46%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(163, 122, 27, 0.022) 0px,
+      rgba(163, 122, 27, 0.022) 1px,
+      transparent 1px,
+      transparent 28px
+    );
+}
+
+/* Deep royal maroon silk backdrop */
+.royal-silk-bg {
+  background-color: var(--maroon-royal);
+  background-image:
+    radial-gradient(ellipse at 50% 25%, rgba(133, 24, 36, 0.58) 0%, transparent 65%),
+    radial-gradient(circle at 50% 100%, rgba(30, 2, 5, 0.88) 0%, transparent 60%);
+}
+
+/* Paithani-inspired narrow gold, maroon & emerald border weave */
+.paithani-border-strip {
+  height: 7px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #d4af37 0px,
+    #d4af37 8px,
+    #6b0f1a 8px,
+    #6b0f1a 13px,
+    #f6e39c 13px,
+    #f6e39c 17px,
+    #1c5443 17px,
+    #1c5443 22px
+  );
+  opacity: 0.92;
+}
+
+/* Metallic gold text gradient */
+.gold-foil-text {
+  background: linear-gradient(135deg, #f6e39c 0%, #d4af37 45%, #9f781c 75%, #ebd282 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Dark antique gold text on cream paper */
+.gold-ink-text {
+  background: linear-gradient(135deg, #78550c 0%, #b38728 50%, #6d4b09 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes slowMandalaSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.82;
+  }
+  85% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 28px), 106vh, 0) rotate(var(--spin-deg, 260deg));
+    opacity: 0;
+  }
+}
+
+@keyframes goldMoteFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(0.9);
+    opacity: 0.28;
+  }
+  50% {
+    transform: translate3d(0, -18px, 0) scale(1.18);
+    opacity: 0.8;
+  }
+}
+
+.animate-mandala-slow {
+  animation: slowMandalaSpin 90s linear infinite;
+  will-change: transform;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 4.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-petal {
+  animation: petalFall var(--fall-duration, 12s) linear var(--fall-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+.animate-gold-mote {
+  animation: goldMoteFloat var(--mote-duration, 5s) ease-in-out var(--mote-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mandala-slow,
+  .animate-gentle-float,
+  .animate-petal,
+  .animate-gold-mote {
+    animation: none !important;
+  }
+}

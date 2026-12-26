@@ -1,0 +1,41 @@
+:root {
+  /* Royal Maharashtrian Palette */
+  --maroon-deep: #320307;
+  --maroon-royal: #4a0404;
+  --maroon-rich: #6b0f1a;
+  --maroon-velvet: #851824;
+
+  /* Antique & Foil Gold */
+  --gold-light: #f6e39c;
+  --gold-champagne: #ebd282;
+  --gold-antique: #d4af37;
+  --gold-bronze: #a37a1b;
+  --gold-deep: #78550c;
+
+  /* Ivory & Parchment Paper */
+  --ivory-pure: #fffdf8;
+  --ivory-warm: #fdf8ee;
+  --cream-soft: #f6ecda;
+  --parchment-tint: #eee0c5;
+
+  /* Traditional Accents */
+  --kumkum: #b31b26;
+  --haldi: #d68910;
+  --paithani-emerald: #1c5443;
+
+  /* Typography Ink */
+  --ink-primary: #2b1410;
+  --ink-secondary: #5c372e;
+  --ink-muted: #7a5449;
+
+  /* Typography Stacks (Authentic Marathi Balbodh + Editorial English Serif) */
+  --font-display-mr: 'Tiro Devanagari Marathi', 'Noto Sans Devanagari', Georgia, serif;
+  --font-body-mr: 'Noto Sans Devanagari', 'Tiro Devanagari Marathi', system-ui, sans-serif;
+  --font-display-en: 'Cormorant Garamond', 'Tiro Devanagari Marathi', Georgia, serif;
+  --font-body-en: 'Lora', 'Noto Sans Devanagari', Georgia, serif;
+
+  /* Shadows & Elevation (kept lightweight for mobile GPU performance) */
+  --shadow-card: 0 14px 36px -10px rgba(50, 3, 7, 0.16), 0 4px 12px -4px rgba(163, 122, 27, 0.14);
+  --shadow-envelope: 0 24px 60px -12px rgba(0, 0, 0, 0.55);
+  --shadow-seal: 0 6px 18px rgba(32, 2, 4, 0.45);
+}

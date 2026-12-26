@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+@import './tokens.css';
+@import './patterns.css';
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--ivory-warm);
+    color: var(--ink-primary);
+    font-family: var(--font-body-mr);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  html[lang='mr'] body {
+    font-family: var(--font-body-mr);
+    line-height: 1.75;
+  }
+
+  html[lang='en'] body {
+    font-family: var(--font-body-en);
+    line-height: 1.65;
+  }
+
+  html[lang='mr'] .font-display {
+    font-family: var(--font-display-mr);
+    line-height: 1.45;
+  }
+
+  html[lang='en'] .font-display {
+    font-family: var(--font-display-en);
+    line-height: 1.2;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Outside @layer so Tailwind tracking-* utilities never break Marathi shirorekha top bar */
+html[lang='mr'],
+html[lang='mr'] * {
+  letter-spacing: 0 !important;
+}
+
+/* Accessible gold focus ring */
+:focus-visible {
+  outline: 2px solid var(--gold-antique);
+  outline-offset: 2px;
+}

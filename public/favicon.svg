@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="maroonSeal" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#7A1120" />
+      <stop offset="65%" stop-color="#4A0404" />
+      <stop offset="100%" stop-color="#2D0206" />
+    </radialGradient>
+    <linearGradient id="goldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E39C" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9A7214" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#maroonSeal)" stroke="url(#goldFoil)" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="24.5" fill="none" stroke="url(#goldFoil)" stroke-width="0.9" stroke-dasharray="2.5 2" opacity="0.85" />
+  <!-- Traditional lotus & kalash crest -->
+  <path d="M32 14 C35 20 38 24 38 28 C38 32 35 35 32 35 C29 35 26 32 26 28 C26 24 29 20 32 14 Z" fill="url(#goldFoil)" opacity="0.92" />
+  <path d="M25 23 C20 24 17 28 19 33 C22 35 26 34 28 31 Z" fill="url(#goldFoil)" opacity="0.78" />
+  <path d="M39 23 C44 24 47 28 45 33 C42 35 38 34 36 31 Z" fill="url(#goldFoil)" opacity="0.78" />
+  <path d="M21 37 Q32 42 43 37 L40 46 Q32 49 24 46 Z" fill="url(#goldFoil)" />
+  <circle cx="32" cy="11" r="1.8" fill="#F6E39C" />
+</svg>
